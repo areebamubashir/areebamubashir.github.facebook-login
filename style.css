@@ -1,0 +1,195 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f0f2f5;
+    font-family: Arial, sans-serif;
+}
+
+/* LOGIN PAGE */
+
+/* Main Container */
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    gap: 25px;
+    padding: 20px;
+}
+
+/* Facebook Heading */
+
+.header {
+    text-align: center;
+    width: 100%;
+}
+
+.header h1 {
+    color: #1877f2;
+    font-size: 60px;
+    margin-bottom: 10px;
+}
+
+.header p {
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+/* Login Form */
+
+.right {
+    background: white;
+    padding: 25px;
+    width: 400px;
+    max-width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px #ccc;
+}
+
+/* Input Fields */
+
+input, select {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+/* Buttons */
+
+button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 17px;
+    color: white;
+}
+
+/* Login Button */
+
+.login {
+    background-color: #1877f2;
+    font-weight: bold;
+}
+
+/* Forgot Password */
+
+.right a {
+    display: block;
+    text-align: center;
+    margin: 15px;
+    color: #1877f2;
+    text-decoration: none;
+}
+
+/* Create Account Button */
+
+.create {
+    background-color: #42b72a;
+    color: white !important;
+    padding: 13px;
+    border-radius: 6px;
+}
+
+hr {
+    margin: 15px 0;
+    border: 1px solid #eee;
+}
+
+
+/* SIGN UP PAGE */
+
+.signup-container {
+    text-align: center;
+    padding: 30px 15px;
+}
+
+/* Facebook Heading */
+
+.signup-container > h1 {
+    color: #1877f2;
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+/* Signup Box */
+
+.signup-box {
+    background: white;
+    width: 400px;
+    max-width: 100%;
+    margin: auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px #ccc;
+    text-align: left;
+}
+
+/* Signup Heading */
+
+.signup-box h2 {
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.signup-box p {
+    color: gray;
+    margin-bottom: 15px;
+}
+
+/* Labels */
+
+.signup-box label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+/* Signup Button */
+
+.signup {
+    background-color: #42b72a;
+    font-weight: bold;
+}
+
+/* Login Link */
+
+.signup-box a {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    color: #1877f2;
+    text-decoration: none;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 500px) {
+
+    .header h1 {
+        font-size: 45px;
+    }
+
+    .header p {
+        font-size: 17px;
+    }
+
+    .right {
+        width: 100%;
+    }
+
+    .signup-box {
+        width: 100%;
+    }
+
+}
